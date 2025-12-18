@@ -1,0 +1,316 @@
+/* ===========================
+   Global Styles
+   =========================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+/* ===========================
+   Platformer Game Section
+   =========================== */
+
+.platformer-section {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.platformer-container {
+  max-width: 1200px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  z-index: 2;
+}
+
+.platformer-content h1 {
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  animation: slideInLeft 0.8s ease-out;
+}
+
+.platformer-content p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 30px;
+  opacity: 0.95;
+  animation: slideInLeft 1s ease-out 0.2s both;
+}
+
+.platformer-content button {
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  font-size: 1.1rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4);
+  animation: slideInLeft 1.2s ease-out 0.4s both;
+}
+
+.platformer-content button:hover {
+  background-color: #ff5252;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(255, 107, 107, 0.6);
+}
+
+.platformer-game-preview {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 30px;
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  animation: slideInRight 0.8s ease-out;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.platformer-game-preview h3 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #ffd93d;
+}
+
+.platformer-game-preview img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.platformer-game-preview .features-list {
+  list-style: none;
+}
+
+.platformer-game-preview .features-list li {
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 1rem;
+}
+
+.platformer-game-preview .features-list li:before {
+  content: "▶ ";
+  color: #ffd93d;
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+/* ===========================
+   Horror Game Section
+   =========================== */
+
+.horror-section {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a0033 0%, #330066 50%, #1a0033 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.horror-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><defs><pattern id="pattern" x="0" y="0" width="100" height="100" patternUnits="userSpaceOnUse"><rect x="10" y="10" width="80" height="80" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="1"/></pattern></defs><rect width="1200" height="600" fill="url(%23pattern)"/></svg>');
+  opacity: 0.3;
+  z-index: 1;
+}
+
+.horror-container {
+  max-width: 1200px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  z-index: 2;
+}
+
+.horror-game-preview {
+  background-color: rgba(0, 0, 0, 0.4);
+  border-radius: 15px;
+  padding: 30px;
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 0, 100, 0.3);
+  box-shadow: 0 0 30px rgba(255, 0, 100, 0.2), inset 0 0 20px rgba(255, 0, 100, 0.1);
+  animation: slideInLeft 0.8s ease-out;
+}
+
+.horror-game-preview h3 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #ff0064;
+  text-shadow: 0 0 10px rgba(255, 0, 100, 0.5);
+}
+
+.horror-game-preview img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  filter: brightness(0.9) contrast(1.1);
+}
+
+.horror-game-preview .features-list {
+  list-style: none;
+}
+
+.horror-game-preview .features-list li {
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255, 0, 100, 0.2);
+  font-size: 1rem;
+  color: #e0e0e0;
+}
+
+.horror-game-preview .features-list li:before {
+  content: "⚠ ";
+  color: #ff0064;
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.horror-content {
+  animation: slideInRight 0.8s ease-out;
+}
+
+.horror-content h1 {
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  background: linear-gradient(45deg, #ff0064, #ff6eff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: 0 0 20px rgba(255, 0, 100, 0.3);
+  filter: drop-shadow(0 0 10px rgba(255, 0, 100, 0.3));
+}
+
+.horror-content p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 30px;
+  opacity: 0.9;
+  color: #d0d0d0;
+}
+
+.horror-content button {
+  background-color: #ff0064;
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  font-size: 1.1rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 20px rgba(255, 0, 100, 0.5);
+}
+
+.horror-content button:hover {
+  background-color: #ff3385;
+  transform: translateY(-3px);
+  box-shadow: 0 0 30px rgba(255, 0, 100, 0.8);
+  text-shadow: 0 0 10px rgba(255, 0, 100, 0.5);
+}
+
+/* ===========================
+   Animations
+   =========================== */
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ===========================
+   Responsive Design
+   =========================== */
+
+@media (max-width: 768px) {
+  .platformer-container,
+  .horror-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .platformer-content h1,
+  .horror-content h1 {
+    font-size: 2.5rem;
+  }
+
+  .platformer-content p,
+  .horror-content p {
+    font-size: 1rem;
+  }
+
+  .platformer-game-preview h3,
+  .horror-game-preview h3 {
+    font-size: 1.5rem;
+  }
+
+  .platformer-section,
+  .horror-section {
+    min-height: auto;
+    padding: 30px 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .platformer-content h1,
+  .horror-content h1 {
+    font-size: 2rem;
+  }
+
+  .platformer-content p,
+  .horror-content p {
+    font-size: 0.95rem;
+  }
+
+  .platformer-content button,
+  .horror-content button {
+    padding: 12px 30px;
+    font-size: 1rem;
+  }
+}
